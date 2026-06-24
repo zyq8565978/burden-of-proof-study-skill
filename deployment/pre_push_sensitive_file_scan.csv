@@ -1,0 +1,10 @@
+﻿relative_path,match_type,status,context,action
+deployment/github_deployment_final_report.md,policy_keyword_cookie,PASS,policy or validator keyword only; no credential value detected,none
+deployment/pre_push_sensitive_file_scan.csv,policy_keyword_token,PASS,policy or validator keyword only; no credential value detected,none
+LICENSE_NOTICE.md,policy_keyword_token,PASS,policy or validator keyword only; no credential value detected,none
+SKILL.md,active_mr_validator_absent,PASS,BoP-only deployment check,none
+SKILL.md,mrbrt_retained,PASS,BoP-only deployment check,none
+SKILL.md,bprf_retained,PASS,BoP-only deployment check,none
+SKILL.md,ros_retained,PASS,BoP-only deployment check,none
+SKILL.md,star_rating_retained,PASS,BoP-only deployment check,none
+SKILL.md,bop_only_scope,PASS,BoP-only deployment check,none
