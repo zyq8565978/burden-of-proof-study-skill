@@ -12,6 +12,10 @@ Stop if any required gate is missing:
 - clean model-ready lock
 - official result registry
 
+Topic discovery is optional and cannot approve a BoP study. It can only produce candidate directions and must route promising topics to Phase 0A.
+
+Do not apply ordinary narrative-review topic criteria directly as BoP feasibility criteria. BoP feasibility must check exact BoP/GBD overlap, enough longitudinal studies, extractable effect estimates, exposure standardization, outcome combinability, reference/TMREL definition and MR-BRT suitability.
+
 No publication package without `official_result_registry.csv`.
 
 No PRISMA finalization without `source_channel_registry.csv`.

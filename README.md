@@ -10,6 +10,7 @@ This Skill does not perform Mendelian randomization, GWAS instrument selection, 
 
 ## Core gates
 
+- Optional pre-phase: topic discovery plugin for candidate risk-outcome pairs
 - Phase 0A: existing BoP / GBD duplicate check
 - Phase 0B: reference BoP schema extraction
 - Phase 0C: PECO and outcome hierarchy lock
@@ -33,6 +34,10 @@ Only `official_status = active_primary` results can enter the abstract and prima
 ## Search-source rules
 
 PubMed can often be handled directly. Embase and Web of Science usually require formal user exports or a documented limitation statement. AnySearch, web search and supplementary discovery cannot replace formal database search exports.
+
+## Topic discovery boundary
+
+The optional `topic_discovery_plugin` can generate candidate risk-outcome directions and a candidate topic matrix from broad disease or exposure areas. It cannot declare a topic suitable for BoP. Promising directions must still pass Phase 0A feasibility and duplicate checks before systematic review or modeling.
 
 ## Data-origin rules
 

@@ -2,6 +2,7 @@
 
 Human or ChatGPT-led expert review should decide:
 
+- whether a broad idea is worth topic discovery
 - topic feasibility
 - exact risk-outcome definition
 - existing BoP/GBD overlap
@@ -12,6 +13,7 @@ Human or ChatGPT-led expert review should decide:
 
 Codex should execute:
 
+- optional candidate topic matrices when requested, without declaring BoP feasibility
 - directory and manifest creation
 - database export parsing
 - deduplication and screening tables

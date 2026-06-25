@@ -1,6 +1,6 @@
 ---
 name: burden-of-proof-study
-description: Use when a project involves Burden of Proof, MR-BRT, BPRF, ROS, star rating, GBD-style risk-outcome evidence grading, conservative evidence strength, or systematic review plus risk-function modeling.
+description: Use when a project involves Burden of Proof, MR-BRT, BPRF, ROS, star rating, GBD-style risk-outcome evidence grading, conservative evidence strength, systematic review plus risk-function modeling, or optional candidate risk-outcome topic discovery before BoP feasibility checks.
 ---
 
 # Burden of Proof Study
@@ -13,7 +13,20 @@ This Skill does not perform Mendelian randomization analysis, GWAS instrument se
 
 ## Core Rule
 
-Start with evidence-to-model mapping, not modeling. Do not run MR-BRT/BoP until the topic, reference schema, outcome hierarchy, duplicate hierarchy, source channels, manual corrections and clean model-ready dataset are locked.
+Start with evidence-to-model mapping, not modeling. Optional topic discovery may generate candidate risk-outcome pairs, but it cannot declare BoP feasibility. Do not run MR-BRT/BoP until the topic, reference schema, outcome hierarchy, duplicate hierarchy, source channels, manual corrections and clean model-ready dataset are locked.
+
+## Optional Pre-Phase Module
+
+Use `references/topic_discovery_plugin.md` only when the user asks to explore possible review topics from a broad disease, exposure or risk-factor area.
+
+The topic discovery plugin may:
+
+- generate candidate risk-outcome pairs;
+- evaluate literature volume, direct reviews, recent competition, saturation and innovation space;
+- output a candidate topic matrix;
+- recommend 1-3 promising directions for review.
+
+It must label recommendations only as `candidate`, `promising for review`, `requires BoP feasibility check`, `not suitable due to saturation` or `not suitable due to sparse evidence`. It must hand every promising direction to Phase 0A for formal BoP feasibility and duplicate checks.
 
 ## Required Phases
 
@@ -42,6 +55,8 @@ Stop before continuing if any are missing:
 - official result registry
 
 No publication package without `official_result_registry.csv`. No PRISMA finalization without `source_channel_registry.csv`. No primary model lock if a primary row is missing `source_page_or_table`.
+
+No topic discovery output may be treated as BoP feasibility approval. Phase 0A must still check exact BoP/GBD overlap, longitudinal evidence, extractable effect estimates, exposure standardization, outcome combinability, reference/TMREL definition and MR-BRT suitability.
 
 Stop if the primary dataset contains digitized, author-curve-derived, deprecated or unapproved exploratory points.
 
@@ -72,6 +87,7 @@ Read as needed:
 - `references/source_channel_audit.md`
 - `references/verification_levels.md`
 - `references/human_chatgpt_codex_roles.md`
+- `references/topic_discovery_plugin.md` when broad topic discovery is requested
 
 ## Validator Scripts
 
